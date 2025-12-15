@@ -16,10 +16,10 @@ echo "Description: $description";
 
 echo "Renaming project..."
 
-original_author="author_name"
-original_name="project_name"
-original_urlname="project_urlname"
-original_description="project_description"
+original_author="TiffWL"
+original_name="python_template_2025_winter_"
+original_urlname="python-template-2025-winter-"
+original_description="Awesome python_template_2025_winter_ created by TiffWL"
 # for filename in $(find . -name "*.*") 
 for filename in $(git ls-files) 
 do
@@ -30,7 +30,7 @@ do
     echo "Renamed $filename"
 done
 
-mv project_name $name
+mv python_template_2025_winter_ $name
 
 # This command runs only once on GHA!
 rm -rf .github/template.yml
